@@ -44,7 +44,7 @@
   {
  "id": "buy",
  "title": "Köp",
- "description": "Vi hjälper dig att hitta ditt drömhem.",
+ "description": "Vi hjälper dig att hitta en bostad.",
  "features": ["Sök bostad", "Visningar", "Buda"]
   },
   {
@@ -57,7 +57,7 @@
  "id": "valuation",
  "title": "Värdering",
  "description": "Få veta vad din bostad är värd.",
- "features": ["Gratis värdering", "Expertråd"]
+ "features": ["Dyr värdering", "Dåliga råd"]
   }
   ]
  }

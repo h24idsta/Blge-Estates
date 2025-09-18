@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blge Estates - Om oss</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body { padding-top: 76px; }
+    .card { transition: transform 0.3s ease; }
+    .card:hover { transform: translateY(-5px); }
+
+    /* Porträttbild i kort */
+    .agents-section .card-img-top {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      object-position: 50% 20%;
+      display: block;
+    }
+
+    .fit-whole .card-img-top { object-fit: contain; background-color: #f8f9fa; }
+    .card:hover .card-img-top { filter: brightness(0.7); }
+
+    .interest-btn {
+      position: absolute;
+      top: 30%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      opacity: 0;
+      transition: opacity 0.3s;
+      z-index: 10;
+    }
+    .card:hover .interest-btn { opacity: 1; }
+  </style>
+</head>
+<body>
+  <!-- View (V) HTML-strukturen -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="indexet.html">
+        <i class="bi bi-house-fill me-2"></i>Blge Estates
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="indexet.html">Hem</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">Om oss</a></li> <!-- Aktiv flik på denna sida -->
+          <li class="nav-item"><a class="nav-link" href="bostader.html">Bostäder</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Tjänster</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Kontakt</a></li>
+          </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mäklare -->
+  <section class="py-5 agents-section">
+    <div class="container">
+      <h2 class="text-center mb-5">Våra Mäklare</h2>
+      <div class="row g-5 justify-content-center" id="propertiesContainer"></div>
+    </div>
+  </section>
+
+  <!-- Arbetstider -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5">Arbetstider och Tillgänglighet</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="list-group" id="workingHoursContainer"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MVC-karta: View = denna HTML, Controller = about.js, Model = about.json. Nödvändig för att göra funktioner interaktiva -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="about.js" defer></script>
+</body>
+</html>

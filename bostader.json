@@ -1,0 +1,63 @@
+{
+  "properties": [
+  {
+ "id": 1,
+ "title": "Lägenhet utan varmvatten",
+ "description": "Lägenhet utan fungerande varmvatten (och dörr utan lås).",
+ "price": "50 500 000 kr",
+ "location": "Knivsöder, Stockholm",
+ "area": "150 kvm",
+ "rooms": "3 rum",
+ "image": "bostad1.jpg",
+ "buttonText": "Anmäl intresse",
+ "buttonClass": "btn btn-primary",
+ "buttonIcon": "bi bi-envelope-fill"
+  },
+  {
+ "id": 2,
+ "title": "Lägenhet utan toalett",
+ "description": "Lägenhet med delat sovrum med granne alt. först till kvarn-principen",
+ "price": "50 500 000 kr",
+ "location": "Ospecificerat, Stockholm",
+ "area": "150 kvm",
+ "rooms": "3 rum",
+ "image": "bostad2.jpg",
+ "buttonText": "Anmäl intresse",
+ "buttonClass": "btn btn-primary",
+ "buttonIcon": "bi bi-envelope-fill"
+  },
+  {
+ "id": 3,
+ "title": "Lägenhet med möbelförbud",
+ "description": "En ok lägenhet som skall förbli helt tom och ingen dammsugning tillåten.",
+ "price": "50 500 000 kr",
+ "location": "Hell on earth, Stockholm",
+ "area": "150 kvm",
+ "rooms": "3 rum",
+ "image": "bostad3.jpg",
+ "buttonText": "Anmäl intresse",
+ "buttonClass": "btn btn-primary",
+ "buttonIcon": "bi bi-envelope-fill"
+  }
+  ],
+  "services": [
+  {
+ "id": "buy",
+ "title": "Köp",
+ "description": "Vi hjälper dig att hitta ditt drömhem.",
+ "features": ["Sök bostad", "Visningar", "Buda"]
+  },
+  {
+ "id": "sell",
+ "title": "Sälj",
+ "description": "Sälj din bostad.",
+ "features": ["Annonsera hos oss", "Boka visning"]
+  },
+  {
+ "id": "valuation",
+ "title": "Värdering",
+ "description": "Få veta vad din bostad är värd.",
+ "features": ["Gratis värdering", "Expertråd"]
+  }
+  ]
+ }

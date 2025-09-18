@@ -1,0 +1,40 @@
+{
+  "properties": [
+    {
+      "title": "Modern lägenhet i centrum",
+      "description": "Ljusa rum och nära till allt.",
+      "price": "2 500 000 kr",
+      "location": "Stockholm",
+      "area": "75 kvm",
+      "rooms": "3 rok",
+      "image": "images/lagenhet1.jpg",
+      "buttonText": "Läs mer",
+      "buttonClass": "btn btn-primary",
+      "buttonIcon": "fas fa-home"
+    },
+    {
+      "title": "Villa vid sjön",
+      "description": "Stor tomt och egen brygga.",
+      "price": "5 900 000 kr",
+      "location": "Uppsala",
+      "area": "180 kvm",
+      "rooms": "6 rok",
+      "image": "images/villa1.jpg",
+      "buttonText": "Kontakta mäklare",
+      "buttonClass": "btn btn-success",
+      "buttonIcon": "fas fa-phone"
+    },
+    {
+      "title": "Charmigt torp på landet",
+      "description": "Mysig stuga med närhet till naturen.",
+      "price": "1 200 000 kr",
+      "location": "Dalarna",
+      "area": "60 kvm",
+      "rooms": "2 rok",
+      "image": "images/torp1.jpg",
+      "buttonText": "Visa detaljer",
+      "buttonClass": "btn btn-warning",
+      "buttonIcon": "fas fa-info-circle"
+    }
+  ]
+}

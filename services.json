@@ -1,0 +1,122 @@
+{
+    "services": [
+      {
+        "id": 1,
+        "title": "Fastighetsmäkleri",
+        "description": "Professionell hjälp med försäljning och köp av bostäder",
+        "icon": "bi bi-house-door-fill",
+        "features": [
+          "Värdering av fastighet",
+          "Marknadsföring och visningar", 
+          "Förhandlingar med köpare",
+          "Hjälp genom hela processen"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Värdering",
+        "description": "Kostnadsfri värdering av din fastighet",
+        "icon": "bi bi-calculator-fill",
+        "features": [
+          "Professionell bedömning",
+          "Marknadsanalys",
+          "Skriftligt värderingsutlåtande",
+          "Ingen kostnad eller förpliktelse"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Rådgivning",
+        "description": "Expertrådgivning inom fastighetsområdet",
+        "icon": "bi bi-chat-dots-fill",
+        "features": [
+          "Juridisk vägledning",
+          "Finansiell rådgivning",
+          "Marknadstrender",
+          "Investeringsråd"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Fastighetsförvaltning",
+        "description": "Komplett förvaltning av hyresfastigheter",
+        "icon": "bi bi-building-fill",
+        "features": [
+          "Hyresgästkontakt",
+          "Underhåll och reparationer",
+          "Ekonomisk redovisning",
+          "Juridisk hantering"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Investering",
+        "description": "Hjälp med fastighetsinvesteringar",
+        "icon": "bi bi-graph-up-arrow",
+        "features": [
+          "Investeringsanalys",
+          "Marknadsprognos",
+          "Riskbedömning",
+          "Portföljplanering"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Hemstyrning",
+        "description": "Smart home-lösningar för moderna hem",
+        "icon": "bi bi-phone-fill",
+        "features": [
+          "Smart belysning",
+          "Klimatkontroll",
+          "Säkerhetssystem",
+          "Energioptimering"
+        ]
+      }
+    ],
+    "pricing": [
+      {
+        "id": 1,
+        "name": "Basic",
+        "price": "1.5% provision",
+        "subtitle": "För privatpersoner som säljer villa/lägenhet",
+        "popular": false,
+        "included": [
+          "Kostnadsfri värdering",
+          "Professionella foton",
+          "Marknadsföring på Hemnet",
+          "Visningar vardagar",
+          "Grundläggande förhandling"
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Premium",
+        "price": "2% provision",
+        "subtitle": "Mest populära paketet för snabb försäljning",
+        "popular": true,
+        "included": [
+          "Allt i Basic",
+          "360° virtuell visning",
+          "Visningar helger",
+          "Avancerad marknadsföring",
+          "Professionell förhandling",
+          "Styling-rådgivning"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "VIP",
+        "price": "2.5% provision",
+        "subtitle": "Exklusiv service för lyxfastigheter",
+        "popular": false,
+        "included": [
+          "Allt i Premium",
+          "Drönerfotografering",
+          "Internationell marknadsföring",
+          "Personlig mäklare 24/7",
+          "Homestyling ingår",
+          "VIP-visningar"
+        ]
+      }
+    ]
+  }

@@ -1,0 +1,11 @@
+{
+  "heading": "Kontakta Oss",
+  "submitText": "Skicka Meddelande",
+  "fields": [
+    { "id": "firstName",  "type": "text",     "label": "Förnamn *",   "required": true,  "col": "col-md-6" },
+    { "id": "lastName",   "type": "text",     "label": "Efternamn *", "required": true,  "col": "col-md-6" },
+    { "id": "email",      "type": "email",    "label": "E-post *",    "required": true,  "col": "col-12" },
+    { "id": "phone",      "type": "tel",      "label": "Telefon",     "placeholder": "Valfritt", "col": "col-12" },
+    { "id": "message",    "type": "textarea", "label": "Meddelande *","required": true,  "rows": 5, "col": "col-12" }
+  ]
+}

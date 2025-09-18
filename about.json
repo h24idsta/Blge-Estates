@@ -1,0 +1,42 @@
+{
+  "agents": [
+    {
+      "id": 1,
+      "name": "Ida Ståhlberg",
+      "phone": "0701-000001",
+      "location": "Stockholm",
+      "experience": "Begränsad till obefintlig erfarenhet",
+      "image": "ida.jpeg",
+      "buttonText": "Kontakta mig",
+      "buttonClass": "btn btn-primary",
+      "buttonIcon": "bi bi-envelope-fill"
+    },
+    {
+      "id": 2,
+      "name": "Amelie Nilsson",
+      "phone": "0702-000002",
+      "location": "Stockholm",
+      "experience": "2 år utan framgång",
+      "image": "amelie.jpeg",
+      "buttonText": "kontakta mig",
+      "buttonClass": "btn btn-primary",
+      "buttonIcon": "bi bi-envelope-fill"
+    }
+  ],
+  "workingHours": [
+    {
+      "agent": "Ida Ståhlberg",
+      "status": "available",
+      "statusText": "Tillgänglig",
+      "schedule": "Måndag-Fredag 09:00-17:00",
+      "availability": "Idag tillgänglig för visningar"
+    },
+    {
+      "agent": "Amelie Nilsson",
+      "status": "busy",
+      "statusText": "Upptagen",
+      "schedule": "Måndag-Fredag 08:00-16:00",
+      "availability": "På visning till 15:30"
+    }
+  ]
+}
